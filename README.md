@@ -1,29 +1,19 @@
-🌌 Solar System Simulation
+# Solar System
 
-Tried making a small solar system model in the browser using HTML, CSS, and JavaScript. Planets move around the Sun with animations, like a mini space setup on a webpage.
+A visual representation of the solar system with orbiting planets and generated stars.
 
-Made this mainly to practice animations and positioning in CSS instead of building the usual static pages.
+## Author
 
-What it does
+**Shivansh**
 
-Sun in the center
+## Tech Stack
 
-Planets orbiting around it
+- **HTML5**: For the structure of the solar system.
+- **CSS3**: For styling, animations (orbits), and layout.
+- **JavaScript**: For dynamically generating background stars.
 
-Smooth circular motion using CSS
+## Features
 
-Runs directly in the browser
-
-What I practiced
-
-CSS keyframe animations
-
-Positioning elements properly
-
-Using transforms for motion
-
-Connecting HTML, CSS, and JS in one project
-
-Tech Used
-
-HTML • CSS • JavaScript
+- CSS-based orbit animations for planets.
+- Dynamic star generation using JavaScript.
+- Responsive design principles.
